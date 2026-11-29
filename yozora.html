@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Download Yozora Browser v2.1.0 for iOS 9</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+        body {
+            background-color: #0b0f19;
+            color: #f1f5f9;
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+            padding: 24px 16px 60px 16px;
+            display: -webkit-box;
+            display: -webkit-flex;
+            display: flex;
+            -webkit-box-orient: vertical;
+            -webkit-box-direction: normal;
+            -webkit-flex-direction: column;
+            flex-direction: column;
+            -webkit-box-align: center;
+            -webkit-align-items: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .header {
+            text-align: center;
+            max-width: 580px;
+            margin-bottom: 24px;
+        }
+        .app-icon {
+            width: 72px;
+            height: 72px;
+            border-radius: 18px;
+            background: -webkit-linear-gradient(135deg, #6366f1, #8b5cf6, #d946ef);
+            background: linear-gradient(135deg, #6366f1, #8b5cf6, #d946ef);
+            display: -webkit-box;
+            display: -webkit-flex;
+            display: flex;
+            -webkit-box-align: center;
+            -webkit-align-items: center;
+            align-items: center;
+            -webkit-box-pack: center;
+            -webkit-justify-content: center;
+            justify-content: center;
+            font-size: 36px;
+            margin: 0 auto 14px auto;
+            box-shadow: 0 8px 24px rgba(99, 102, 241, 0.4);
+        }
+        .header h1 {
+            font-size: 24px;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 6px;
+        }
+        .header .badge {
+            display: inline-block;
+            background: rgba(16, 185, 129, 0.15);
+            color: #10b981;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 20px;
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            margin-bottom: 8px;
+        }
+        .header p {
+            font-size: 13px;
+            color: #94a3b8;
+            line-height: 1.5;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 580px;
+            display: -webkit-box;
+            display: -webkit-flex;
+            display: flex;
+            -webkit-box-orient: vertical;
+            -webkit-box-direction: normal;
+            -webkit-flex-direction: column;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .card {
+            background: #131b2e;
+            border: 1px solid #1e293b;
+            border-radius: 18px;
+            padding: 18px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .card-title {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 6px;
+            display: -webkit-box;
+            display: -webkit-flex;
+            display: flex;
+            -webkit-box-align: center;
+            -webkit-align-items: center;
+            align-items: center;
+            gap: 8px;
+        }
+        .card-desc {
+            font-size: 13px;
+            color: #94a3b8;
+            line-height: 1.4;
+            margin-bottom: 14px;
+        }
+
+        .btn-download {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            border-radius: 12px;
+            font-size: 15px;
+            font-weight: 700;
+            text-align: center;
+            text-decoration: none;
+            color: #ffffff;
+            cursor: pointer;
+            border: none;
+            -webkit-transition: all 0.15s ease;
+            transition: all 0.15s ease;
+        }
+        .btn-primary {
+            background: -webkit-linear-gradient(135deg, #2563eb, #3b82f6);
+            background: linear-gradient(135deg, #2563eb, #3b82f6);
+            box-shadow: 0 4px 14px rgba(37, 99, 235, 0.4);
+        }
+        .btn-primary:active {
+            -webkit-transform: scale(0.98);
+            transform: scale(0.98);
+            background: #1d4ed8;
+        }
+
+        .btn-secondary {
+            background: #1e293b;
+            border: 1px solid #334155;
+            color: #cbd5e1;
+            margin-top: 8px;
+        }
+        .btn-secondary:active {
+            background: #334155;
+        }
+
+        .guide-box {
+            background: #161e31;
+            border: 1px solid #24324f;
+            border-radius: 16px;
+            padding: 16px;
+        }
+        .guide-step {
+            font-size: 13px;
+            color: #cbd5e1;
+            line-height: 1.6;
+            margin-bottom: 10px;
+            display: -webkit-box;
+            display: -webkit-flex;
+            display: flex;
+            gap: 8px;
+        }
+        .step-num {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #3b82f6;
+            color: #fff;
+            display: -webkit-box;
+            display: -webkit-flex;
+            display: flex;
+            -webkit-box-align: center;
+            -webkit-align-items: center;
+            align-items: center;
+            -webkit-box-pack: center;
+            -webkit-justify-content: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 800;
+            -webkit-flex-shrink: 0;
+            flex-shrink: 0;
+        }
+
+        .features-list {
+            font-size: 12.5px;
+            color: #94a3b8;
+            line-height: 1.6;
+            padding-left: 18px;
+        }
+        .features-list li {
+            margin-bottom: 6px;
+        }
+        .features-list b {
+            color: #f1f5f9;
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 24px;
+            background: #10b981;
+            color: #ffffff;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 13px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+            opacity: 0;
+            pointer-events: none;
+            -webkit-transition: opacity 0.3s;
+            transition: opacity 0.3s;
+            z-index: 100;
+        }
+        .toast.show {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="app-icon">🪐</div>
+        <h1>Yozora Browser v2.1.0</h1>
+        <div class="badge">🔥 Just Released • Updated Today!</div>
+        <p>The modern WebKit browser for iOS 5 – 9.3.5 with real JIT, WebAssembly, modern TLS, and ad-blocking.</p>
+    </div>
+
+    <div class="container">
+
+        <!-- 1. DEB INSTALLER (RECOMMENDED) -->
+        <div class="card" style="border-color: #3b82f6; box-shadow: 0 4px 20px rgba(59, 130, 246, 0.25);">
+            <div class="card-title" style="color: #60a5fa;">
+                <span>📦</span>
+                <span>Option 1: Cydia / Filza DEB (Recommended)</span>
+            </div>
+            <div class="card-desc">
+                Permanent installation directly to <code>/Applications</code> with root entitlements. Never expires, no 7-day resigning!
+            </div>
+            <a class="btn-download btn-primary" href="https://github.com/sqmrak/yozora/releases/download/v2.1.0-stable/Yozora-v2.1.0-stable-armv7.deb">
+                ⬇ Download Yozora v2.1.0 (.deb - 65.8 MB)
+            </a>
+            <button class="btn-download btn-secondary" onclick="copyLink('https://github.com/sqmrak/yozora/releases/download/v2.1.0-stable/Yozora-v2.1.0-stable-armv7.deb')">
+                📋 Copy Direct DEB Link
+            </button>
+        </div>
+
+        <!-- 2. THINNED ARMV7 IPA -->
+        <div class="card" style="border-color: #8b5cf6;">
+            <div class="card-title" style="color: #a78bfa;">
+                <span>📱</span>
+                <span>Option 2: Thinned 32-bit IPA (iPad 2 / mini 1)</span>
+            </div>
+            <div class="card-desc">
+                Thinned armv7 package (half the size of the universal IPA). Install using Filza IPA installer or AppSync Unified.
+            </div>
+            <a class="btn-download btn-primary" style="background: linear-gradient(135deg, #7c3aed, #9333ea);" href="https://github.com/WizardSyr/cryptodesk/releases/download/v2.1.0-yozora/Yozora-v2.1.0-stable-armv7.ipa">
+                ⬇ Download Yozora armv7 (.ipa - 67.4 MB)
+            </a>
+            <button class="btn-download btn-secondary" onclick="copyLink('https://github.com/WizardSyr/cryptodesk/releases/download/v2.1.0-yozora/Yozora-v2.1.0-stable-armv7.ipa')">
+                📋 Copy IPA Link
+            </button>
+        </div>
+
+        <!-- 3. UNIVERSAL FAT IPA -->
+        <div class="card">
+            <div class="card-title">
+                <span>🌐</span>
+                <span>Option 3: Universal Fat IPA (armv7 + arm64)</span>
+            </div>
+            <div class="card-desc">
+                Official universal package containing both 32-bit and 64-bit engine slices.
+            </div>
+            <a class="btn-download btn-secondary" href="https://github.com/sqmrak/yozora/releases/download/v2.1.0-stable/Yozora-v2.1.0-stable.ipa">
+                ⬇ Download Universal IPA (113.7 MB)
+            </a>
+        </div>
+
+        <!-- Instructions -->
+        <div class="guide-box">
+            <div class="card-title" style="font-size: 15px; color: #fbbf24; margin-bottom: 12px;">
+                <span>📲</span>
+                <span>How to Install via Filza on iPad 2:</span>
+            </div>
+            <div class="guide-step">
+                <div class="step-num">1</div>
+                <div>Tap the blue <b>Download Yozora (.deb)</b> button above in Safari.</div>
+            </div>
+            <div class="guide-step">
+                <div class="step-num">2</div>
+                <div>Safari will prompt to download or <b>Open in Filza</b>. Tap <b>Open in Filza</b>.</div>
+            </div>
+            <div class="guide-step">
+                <div class="step-num">3</div>
+                <div>In Filza, tap <b>Yozora-v2.1.0-stable-armv7.deb</b> and tap <b>Install</b> (top right).</div>
+            </div>
+            <div class="guide-step">
+                <div class="step-num">4</div>
+                <div>When the terminal shows <code>exit 0</code>, tap <b>Respring</b>. Yozora is ready!</div>
+            </div>
+        </div>
+
+        <!-- What's New in v2.1.0 -->
+        <div class="card">
+            <div class="card-title" style="font-size: 15px; color: #38bdf8; margin-bottom: 10px;">
+                <span>✨</span>
+                <span>What's New in v2.1.0:</span>
+            </div>
+            <ul class="features-list">
+                <li><b>🛡️ 245 Blocked Ad Hosts:</b> AdSense, Taboola, Outbrain, and MGID blocked to save RAM.</li>
+                <li><b>📜 Tampermonkey Scripts:</b> Run and manage <code>.user.js</code> userscripts on any page.</li>
+                <li><b>🔍 Pinch to Zoom:</b> Pinch zoom layout from 25% to 100% like native Safari.</li>
+                <li><b>✨ Smooth Tab Switching:</b> No more white/blank flashes; animated slide on iPad.</li>
+                <li><b>🕵️ User Agent Switcher:</b> Switch between iPad Safari, Desktop Chrome, and Firefox.</li>
+                <li><b>📖 Offline Reader & Page Saver:</b> Save web pages to read offline without internet.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="toast" id="toast">Link copied to clipboard!</div>
+
+    <script>
+        function copyLink(url) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(url).then(showToast);
+            } else {
+                var el = document.createElement("textarea");
+                el.value = url;
+                document.body.appendChild(el);
+                el.select();
+                document.execCommand("copy");
+                document.body.removeChild(el);
+                showToast();
+            }
+        }
+        function showToast() {
+            var t = document.getElementById("toast");
+            t.className = "toast show";
+            setTimeout(function() { t.className = "toast"; }, 2500);
+        }
+    </script>
+</body>
+</html>
